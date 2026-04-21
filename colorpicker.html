@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .color-picker {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .color-display {
+            width: 100px;
+            height: 100px;
+            margin-top: 20px;
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+<body>
+<p>
+Choose Your Color:
+</p> 
+   <div class="color-picker">
+        <input type="color" id="colorInput" value="#ff0000">
+        <div class="color-display" id="colorDisplay"></div>
+    </div>
+    <script>
+        const colorInput = document.getElementById('colorInput');
+        const colorDisplay = document.getElementById('colorDisplay');
+
+        colorInput.addEventListener('input', () => {
+            colorDisplay.style.backgroundColor = colorInput.value;
+        });
+
+        // Initialize the color display with the default value
+        colorDisplay.style.backgroundColor = colorInput.value;
+    </script>
+    <div class="clothing-item">
+        <input type="checkbox" id="shirt" name="clothing" value="shirt">
+        <label for="shirt">Shirt</label>
+        <input type="checkbox" id="pants" name="clothing" value="pants">
+        <label for="pants">Pants</label>
+        <input type="checkbox" id="hat" name="clothing" value="hat">
+        <label for="hat">Hat</label>                
+    </div>
+    <script>
+        const clothingItems = document.querySelectorAll('input[name="clothing"]');
+        clothingItems.forEach(item => {
+            item.addEventListener('change', () => {
+                console.log(`${item.value} is ${item.checked ? 'selected' : 'deselected'}`);
+            });
+        });
+    </script>   
+    
+
+</body>
+</html>

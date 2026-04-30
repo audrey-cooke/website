@@ -1,8 +1,15 @@
+if blue
+  if green
+      print yes
+  else if red 
+      print yes
+  else
+      print no
+else if Silver
 
-const shirt = 'brown'; // example value, adjust as needed
-
-if (shirt === 'brown' || shirt === 'green' || shirt === 'red') {
-    //choose gold
-} else {
-    //choose silver
-}
+   if purple
+       Print yes
+   else
+       print no
+else 
+   print no
